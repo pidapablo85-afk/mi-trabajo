@@ -1,0 +1,76 @@
+
+body{
+    background-image:url(fondo-blanco-organico_1199-324.avif) ;
+    margin: 0;
+    min-height: 100vh;
+    background-position: center;
+
+
+}
+header{
+    background-color: rgb(241, 245, 245);
+    margin: 0px 60px;
+    text-align: center;
+    filter: sepia(4px);
+    box-shadow: 12px 56px 54px  rgb(106, 129, 2);
+}
+h1{
+    color: rgb(14, 15, 17);
+    font-size: 130px;
+    filter: saturate(4px);
+    box-shadow: 3px 34px 98px rgb(71, 69, 69) ;
+}
+h2{
+    width:80% ;
+    font-size: 38px;
+    color: rgb(5, 5, 5);
+    margin: 7px 160px;
+    filter: contrast(5px);
+    box-shadow: 3px 45px 97px  rgb(69, 78, 27);
+}
+button{
+    background-color: rgb(243, 2, 2);
+    width: 40%;
+    height: 50px;
+    text-align: center;
+    font-size: 120%;
+    margin: 23px 57px;
+    border-radius: 40%;
+    filter: opacity(4px);
+    box-shadow: 12px 15px 39px  rgb(33, 37, 37);
+    
+}
+.fa-barcode{
+    font-size: 160px;
+    color: rgb(15, 16, 17);
+    margin: 0px 800px;
+    filter: drop-shadow(7px);
+    box-shadow: 8px 49px 82px  rgba(51, 44, 42, 0.897);
+
+}
+h3{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 25px;
+    text-decoration: underline;
+}
+h4{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    font-style: italic;
+    
+}
+h5{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size:18px ;
+    font-style: italic;
+}
+.ama{
+    justify-content: right;
+    display: flex;
+
+}
+
+.fa-cloudflare{
+    color: black;
+    padding: 1%;
+}

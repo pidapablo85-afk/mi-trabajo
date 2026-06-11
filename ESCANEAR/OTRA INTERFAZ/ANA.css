@@ -1,0 +1,30 @@
+body{
+    background-color: rgb(4, 85, 85);
+    margin: 60px 87px;
+    padding: 4%;
+}
+header{
+    background-color: rgb(253, 254, 255);
+    height: 1070px;
+    width: 70%;
+    border-radius: 4px;
+}
+h1{
+    margin: 55px 90px;
+    font-size: 44px;
+}
+h2{
+    margin: 55px 100px;
+    font-size: small;
+    text-decoration: solid;
+}
+h3{
+    margin: 55px 100px;
+    font-size: small;
+    text-decoration: solid;
+}
+h4{
+    margin: 34px 78px;
+    font-size: smaller;
+    text-decoration: wavy;
+}
